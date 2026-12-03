@@ -38,6 +38,8 @@
   "scripts": {
     "test": "vitest run",
     "lint": "eslint",
+    "render:trio": "node scripts/render-trio-arc.js",
+    "build": "rollup -c",
     "prepublishOnly": "rm -rf dist && rollup -c"
   },
   "engines": {
